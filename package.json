@@ -24,6 +24,15 @@
     "static-site"
   ],
   "license": "MIT",
+  "author": "Cnkrru",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cnkrru/hpress.git"
+  },
+  "homepage": "https://github.com/Cnkrru/hpress#readme",
+  "bugs": {
+    "url": "https://github.com/Cnkrru/hpress/issues"
+  },
   "dependencies": {
     "@mdit/plugin-container": "^2.2.0",
     "@mdit/plugin-katex": "^1.2.1",
