@@ -1,0 +1,80 @@
+/* ====================<文章页布局>==================== */
+.post {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 32px 0 24px;
+  display: flex;
+}
+.post-sidebar {
+  max-height: calc(100vh - 56px - 16px - var(--space-sm));
+  box-sizing: border-box;
+  padding: var(--space-xs) 0;
+  flex: 0 0 240px;
+  align-self: flex-start;
+  position: sticky;
+  top: 72px;
+  overflow-y: auto;
+}
+.post-main {
+  flex: auto;
+  min-width: 0;
+}
+.mian-footer {
+  border-top: 1px solid color-mix(in srgb, var(--g-color) 12%, transparent);
+  margin-top: 48px;
+  padding-top: 24px;
+}
+@media (width<=1280px) {
+  .post {
+    gap: 24px;
+  }
+}
+@media (width<=1024px) {
+  .post-sidebar {
+    z-index: 200;
+    background: var(--g-bg);
+    border-right: 1px solid color-mix(in srgb, var(--g-color) 12%, transparent);
+    box-sizing: border-box;
+    width: 260px;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
+    padding: 16px 16px 24px;
+    overscroll-behavior: contain;
+    flex: none;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    display: block;
+    position: fixed;
+    top: 0;
+    bottom: auto;
+    left: 0;
+    overflow-y: auto;
+    transform: translate(-100%);
+  }
+  .post-sidebar.open {
+    transform: translate(0);
+    box-shadow: 4px 0 24px #00000026;
+  }
+  .sidebar-mask {
+    display: block;
+  }
+  body.drawer-open {
+    overflow: hidden;
+  }
+}
+@media (width<=768px) {
+  .post {
+    gap: 0;
+    padding: 16px 0;
+  }
+}
+@media (width<=480px) {
+  .post {
+    padding: 8px 0;
+  }
+  .mian-footer {
+    margin-top: 32px;
+    padding-top: 16px;
+  }
+}

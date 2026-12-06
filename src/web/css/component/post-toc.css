@@ -1,0 +1,178 @@
+/* ====================<目录与移动端导航>==================== */
+.local-nav {
+  display: none;
+}
+@media (width<=768px) {
+  .local-nav {
+    z-index: 90;
+    background: color-mix(in srgb, var(--g-bg) 88%, transparent);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid color-mix(in srgb, var(--g-color) 12%, transparent);
+    box-sizing: border-box;
+    height: 40px;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: 0 16px;
+    display: flex;
+    position: sticky;
+    top: 56px;
+  }
+  .ln-btn {
+    border-radius: var(--radius-sm);
+    color: color-mix(in srgb, var(--g-text) 70%, transparent);
+    cursor: pointer;
+    background: 0 0;
+    border: none;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 6px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    transition:
+      color 0.15s,
+      background 0.15s;
+    display: inline-flex;
+  }
+  .ln-btn:hover {
+    color: var(--g-color);
+    background: color-mix(in srgb, var(--g-color) 8%, transparent);
+  }
+  .ln-icon {
+    width: 16px;
+    height: 16px;
+    display: block;
+  }
+  .ln-caret {
+    transition: transform 0.2s;
+  }
+  .ln-toc.open .ln-caret {
+    transform: rotate(180deg);
+  }
+  .ln-panel {
+    box-sizing: border-box;
+    max-height: 60vh;
+    padding: var(--space-xs) 0;
+    background: color-mix(in srgb, var(--g-bg) 96%, transparent);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    backdrop-filter: blur(16px) saturate(180%);
+    border: 1px solid color-mix(in srgb, var(--g-color) 15%, transparent);
+    border-radius: var(--radius-md);
+    box-shadow: 0 8px 24px var(--g-shadow);
+    z-index: 10;
+    overscroll-behavior: contain;
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    right: 0;
+    overflow-y: auto;
+  }
+  .ln-item {
+    text-align: left;
+    width: 100%;
+    font: inherit;
+    padding: 6px var(--space-sm);
+    color: color-mix(in srgb, var(--g-text) 72%, transparent);
+    border-radius: var(--radius-sm);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    background: 0 0;
+    border: none;
+    margin: 1px 0;
+    font-size: 13px;
+    line-height: 1.5;
+    transition:
+      color 0.15s,
+      background 0.15s;
+    overflow: hidden;
+  }
+  .ln-item:hover {
+    color: var(--g-color);
+    background: color-mix(in srgb, var(--g-color) 8%, transparent);
+  }
+}
+
+@media (width<=480px) {
+  .local-nav {
+    padding: 0 8px;
+  }
+}
+.toc-sidebar {
+  width: 220px;
+  max-height: calc(100vh - 56px - 16px - var(--space-sm));
+  box-sizing: border-box;
+  padding: var(--space-xs) 0;
+  margin-top: var(--space-sm);
+  flex-shrink: 0;
+  align-self: flex-start;
+  position: sticky;
+  top: 72px;
+  overflow-y: auto;
+}
+.toc-box {
+  border-left: var(--border-width) solid
+    color-mix(in srgb, var(--g-color) 25%, transparent);
+}
+.toc-head {
+  padding: 6px var(--space-sm);
+  color: var(--g-text);
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+}
+.toc-list {
+  padding: 0 var(--space-xs);
+  flex-direction: column;
+  display: flex;
+}
+.toc-item {
+  text-align: left;
+  width: 100%;
+  font: inherit;
+  padding: 4px var(--space-sm);
+  color: var(--g-text);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  background: 0 0;
+  border: none;
+  border-left: 2px solid #0000;
+  margin: 1px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  transition:
+    color 0.15s,
+    background 0.15s;
+  overflow: hidden;
+}
+.toc-item:hover {
+  color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 8%, transparent);
+}
+.toc-item-on,
+.toc-item-on:hover {
+  color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 10%, transparent);
+  border-left-color: var(--g-color);
+  font-weight: 600;
+}
+@media (width<=1280px) {
+  .toc-sidebar {
+    width: 200px;
+  }
+}
+@media (width<=1024px) {
+  .toc-sidebar {
+    width: 180px;
+  }
+}
+@media (width<=768px) {
+  .toc-sidebar {
+    display: none;
+  }
+}

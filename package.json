@@ -1,0 +1,46 @@
+{
+  "name": "hpress",
+  "version": "0.1.1",
+  "description": "Hpress：纯 Node 构建期直出的静态文档站，docs/ 目录即站点，无 Vue / Vite",
+  "type": "module",
+  "bin": {
+    "hp": "./bin/hp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    ".hp/public/favicon.ico"
+  ],
+  "scripts": {
+    "dev": "tsx src/node/cli/dev.ts",
+    "build": "tsx src/node/cli/build.ts",
+    "preview": "tsx src/node/cli/dev.ts --no-watch",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "ssg",
+    "docs",
+    "markdown",
+    "static-site"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@mdit/plugin-container": "^2.2.0",
+    "@mdit/plugin-katex": "^1.2.1",
+    "@mdit/plugin-tab": "^2.1.1",
+    "katex": "^0.19.1",
+    "markdown-it": "^15.0.3",
+    "minisearch": "^7.2.0",
+    "shiki": "^4.6.0",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.12.0"
+  }
+}

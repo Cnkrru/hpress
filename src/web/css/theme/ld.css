@@ -1,0 +1,9 @@
+/* ====================<亮暗图标>==================== */
+/* 两枚图标默认都渲染，由 body 的 light / dark 隐藏另一枚 */
+body.dark .ld-icon-light {
+  display: none;
+}
+
+body.light .ld-icon-dark {
+  display: none;
+}

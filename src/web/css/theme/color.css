@@ -1,0 +1,39 @@
+/* ====================<亮暗配色>==================== */
+.light {
+  --g-color: #218bff;
+  --g-bg: #fff;
+  --glass-r: 247;
+  --glass-g: 247;
+  --glass-b: 248;
+  --g-text: #1f2328;
+  --g-hover: #0969da;
+  --g-shadow: #00000014;
+  --g-gradient: linear-gradient(90deg, #0969da, #0550ae, #0969da);
+  --shiki-background: #f6f8fa;
+  --shiki-foreground: #1f2328;
+  --shiki-token-keyword: #cf222e;
+  --shiki-token-function: #8250df;
+  --shiki-token-string-expression: #0a3069;
+  --shiki-token-constant: #0550ae;
+  --shiki-token-parameter: #953800;
+  --shiki-token-comment: #6e7781;
+}
+.dark {
+  --g-color: #8fcaff;
+  --g-bg: #0d1117;
+  --glass-r: 22;
+  --glass-g: 27;
+  --glass-b: 34;
+  --g-text: #c9d1d9;
+  --g-hover: #bfe2ff;
+  --g-shadow: #00000080;
+  --g-gradient: linear-gradient(90deg, #63b0ff, #8fcaff, #63b0ff);
+  --shiki-background: #161b22;
+  --shiki-foreground: #c9d1d9;
+  --shiki-token-keyword: #ff7b72;
+  --shiki-token-function: #d2a8ff;
+  --shiki-token-string-expression: #a5d6ff;
+  --shiki-token-constant: #79c0ff;
+  --shiki-token-parameter: #ffa657;
+  --shiki-token-comment: #8b949e;
+}

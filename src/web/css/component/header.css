@@ -1,0 +1,185 @@
+/* ====================<顶栏与导航>==================== */
+.logo {
+  flex-shrink: 0;
+  align-items: center;
+  height: 56px;
+  text-decoration: none;
+  transition: opacity 0.12s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+}
+.logo p {
+  letter-spacing: -0.01em;
+  color: var(--g-text);
+  margin: 0;
+  line-height: 1;
+  white-space: nowrap;
+  font-family:
+    Noto Serif SC,
+    Songti SC,
+    SimSun,
+    serif;
+  font-size: 1.125rem;
+  font-weight: 700;
+  transition: opacity 0.12s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.logo:hover {
+  opacity: 0.8;
+}
+.logo:hover p {
+  color: var(--g-color);
+}
+.nav {
+  flex-shrink: 0;
+}
+.nav-links {
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.nav-item a {
+  color: color-mix(in srgb, var(--g-text) 55%, transparent);
+  white-space: nowrap;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.12s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.nav-item a:hover,
+.nav-item a.router-link-active {
+  color: var(--g-color);
+}
+@media (width<=1024px) {
+  .nav-links {
+    gap: 18px;
+  }
+}
+@media (width<=768px) {
+  .nav {
+    display: none;
+  }
+}
+.el-btn {
+  border: 1px solid color-mix(in srgb, var(--g-color) 15%, transparent);
+  width: 34px;
+  height: 34px;
+  color: color-mix(in srgb, var(--g-text) 55%, transparent);
+  cursor: pointer;
+  background: 0 0;
+  border-radius: 5px;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  transition:
+    color 0.12s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.12s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.12s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+}
+.el-btn:hover {
+  color: var(--g-color);
+  border-color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 8%, transparent);
+}
+.icon {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+.hamburger {
+  border: 1px solid color-mix(in srgb, var(--g-color) 15%, transparent);
+  width: 34px;
+  height: 34px;
+  color: color-mix(in srgb, var(--g-text) 55%, transparent);
+  cursor: pointer;
+  background: 0 0;
+  border-radius: 5px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  display: none;
+}
+.hamburger:hover {
+  color: var(--g-color);
+  border-color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 8%, transparent);
+}
+.hamburger svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+@media (width<=1024px) {
+  .hamburger {
+    display: flex;
+  }
+}
+.header {
+  z-index: 100;
+  background: color-mix(in srgb, var(--g-bg) 85%, transparent);
+  -webkit-backdrop-filter: saturate(180%) blur(16px);
+  backdrop-filter: saturate(180%) blur(16px);
+  border-bottom: 1px solid color-mix(in srgb, var(--g-color) 12%, transparent);
+  box-sizing: border-box;
+  flex-flow: row nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  height: 56px;
+  min-height: 56px;
+  padding: 0 24px;
+  transition:
+    background 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  position: sticky;
+  top: 0;
+}
+.el-list {
+  flex-shrink: 0;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+  display: flex;
+}
+.el-link {
+  border: 1px solid color-mix(in srgb, var(--g-color) 15%, transparent);
+  width: 34px;
+  height: 34px;
+  color: color-mix(in srgb, var(--g-text) 55%, transparent);
+  border-radius: 5px;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  transition:
+    color 0.12s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.12s cubic-bezier(0.16, 1, 0.3, 1),
+    background 0.12s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+}
+.el-link:hover {
+  color: var(--g-color);
+  border-color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 8%, transparent);
+}
+.icon {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+@media (width<=1024px) {
+  .header {
+    gap: 12px;
+    padding: 0 16px;
+  }
+}
+@media (width<=480px) {
+  .header {
+    padding: 0 8px;
+  }
+  .el-list {
+    gap: 8px;
+  }
+}

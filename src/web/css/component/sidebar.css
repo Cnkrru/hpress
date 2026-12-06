@@ -1,0 +1,211 @@
+/* ====================<文档侧栏>==================== */
+.sidebar-inner {
+  padding: 4px 0 8px;
+}
+
+.sb-head {
+  border-bottom: 1px solid color-mix(in srgb, var(--g-text) 8%, transparent);
+  margin-bottom: 6px;
+  padding: 4px 8px 10px;
+  color: color-mix(in srgb, var(--g-text) 50%, transparent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  display: flex;
+}
+
+.sb-close {
+  border-radius: 4px;
+  width: 24px;
+  height: 24px;
+  color: color-mix(in srgb, var(--g-text) 50%, transparent);
+  cursor: pointer;
+  background: 0 0;
+  border: none;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  transition:
+    color 0.15s,
+    background 0.15s;
+  display: none;
+}
+
+.sb-close svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.sb-close:hover {
+  color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 8%, transparent);
+}
+
+.sb-tree {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sb-tree li {
+  list-style: none;
+}
+
+.sb-row {
+  margin: 0;
+}
+
+.sb-text {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.sb-folder-head {
+  border-radius: 6px;
+  margin: 1px 0;
+  padding: 6px 8px;
+  color: color-mix(in srgb, var(--g-text) 85%, transparent);
+  cursor: pointer;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition:
+    color 0.15s,
+    background 0.15s;
+  display: flex;
+}
+
+.sb-folder-head:hover {
+  color: var(--g-text);
+  background: color-mix(in srgb, var(--g-text) 5%, transparent);
+}
+
+.sb-folder-head .sb-text {
+  color: inherit;
+  text-decoration: none;
+}
+
+.sb-row.is-folder:has(.sb-link.on) > .sb-folder-head .sb-text {
+  color: var(--g-color);
+}
+
+.sb-caret {
+  border-radius: 4px;
+  width: 16px;
+  height: 16px;
+  color: color-mix(in srgb, var(--g-text) 40%, transparent);
+  cursor: pointer;
+  background: 0 0;
+  border: none;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  transition:
+    transform 0.2s,
+    color 0.15s;
+  display: inline-flex;
+}
+
+.sb-caret:hover {
+  color: var(--g-color);
+}
+
+.sb-folder-head.open > .sb-caret {
+  transform: rotate(90deg);
+}
+
+.sb-link {
+  border-radius: 6px;
+  align-items: center;
+  margin: 1px 0;
+  padding: 6px 8px;
+  color: color-mix(in srgb, var(--g-text) 68%, transparent);
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    color 0.15s,
+    background 0.15s;
+  display: flex;
+}
+
+.sb-link:hover {
+  color: var(--g-text);
+  background: color-mix(in srgb, var(--g-text) 5%, transparent);
+}
+
+.sb-link.on {
+  color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 8%, transparent);
+  box-shadow: inset 2px 0 0 var(--g-color);
+  font-weight: 600;
+}
+
+.sb-link.on:hover {
+  background: color-mix(in srgb, var(--g-color) 11%, transparent);
+}
+
+.sb-sub {
+  border-left: 1px solid color-mix(in srgb, var(--g-text) 10%, transparent);
+  margin: 2px 0 4px 8px;
+  padding: 0 0 0 8px;
+  list-style: none;
+}
+
+.sb-empty {
+  padding: 0 var(--space-sm);
+  color: color-mix(in srgb, var(--g-text) 45%, transparent);
+  margin: 0;
+  font-size: 13px;
+}
+
+.sidebar-mask {
+  z-index: 199;
+  opacity: 0;
+  pointer-events: none;
+  background: #0006;
+  transition: opacity 0.2s;
+  display: none;
+  position: fixed;
+  inset: 0;
+}
+
+.sidebar-mask.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* 折叠开关：默认展开由数据决定，用户点击只切 .collapsed */
+.sb-row.collapsed > .sb-sub {
+  display: none;
+}
+
+/* 首页与 404 不显示汉堡按钮 */
+.header:not(.is-post) .hamburger {
+  display: none;
+}
+
+/* 移动端目录面板用 hidden 控制显隐 */
+.ln-panel[hidden] {
+  display: none !important;
+}
+
+@media (width<=1024px) {
+  .sidebar-inner {
+    padding: 0;
+  }
+  .sb-close {
+    display: inline-flex;
+  }
+}

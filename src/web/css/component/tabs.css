@@ -1,0 +1,44 @@
+/* ====================<tabs 结构适配>==================== */
+/* blog-v2 的 tabs：radio 嵌在 label 内、面板紧跟 label；base.css 里的旧结构规则不再命中 */
+.content .tabs {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.content .tabs .tabs-tab {
+  display: flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 0.9em;
+  color: color-mix(in srgb, var(--g-text) 70%, transparent);
+  border-bottom: 2px solid transparent;
+  background: color-mix(in srgb, var(--g-color) 6%, transparent);
+}
+
+.content .tabs .tabs-tab input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.content .tabs .tabs-tab:has(> input[type="radio"]:checked) {
+  color: var(--g-color);
+  border-bottom-color: var(--g-color);
+  font-weight: 600;
+}
+
+.content .tabs .tabs-panel {
+  order: 1;
+  flex: 0 0 100%;
+  width: 100%;
+  white-space: normal;
+}
+
+.content .tabs .tabs-tab:has(> input[type="radio"]:checked) + .tabs-panel {
+  display: block;
+}

@@ -1,0 +1,82 @@
+/* ====================<上一篇 / 下一篇>==================== */
+.postnav-area {
+  justify-content: center;
+  align-items: stretch;
+  gap: var(--space-md);
+  flex-direction: row;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+}
+.post-btn {
+  box-sizing: border-box;
+  width: 50%;
+  height: fit-content;
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid color-mix(in srgb, var(--g-color) 15%, transparent);
+  background: color-mix(in srgb, var(--g-bg) 50%, transparent);
+  cursor: pointer;
+  border-radius: 8px;
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+.post-btn:hover {
+  border-color: var(--g-color);
+  background: color-mix(in srgb, var(--g-color) 5%, transparent);
+}
+.post-btn.is-disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.post-btn.is-disabled:hover {
+  border-color: color-mix(in srgb, var(--g-color) 15%, transparent);
+  background: color-mix(in srgb, var(--g-bg) 50%, transparent);
+}
+.pre-post {
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  flex-direction: column;
+  display: flex;
+}
+.next-post {
+  justify-content: center;
+  align-items: flex-end;
+  gap: var(--space-xs);
+  flex-direction: column;
+  display: flex;
+}
+.post-label {
+  letter-spacing: 0.05em;
+  color: color-mix(in srgb, var(--g-text) 45%, transparent);
+  font-size: 12px;
+  font-weight: 500;
+}
+.post-title {
+  color: var(--g-text);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  overflow: hidden;
+}
+@media (width<=768px) {
+  .postnav-area {
+    gap: var(--space-sm);
+  }
+  .post-btn {
+    padding: var(--space-sm) var(--space-md);
+  }
+}
+@media (width<=480px) {
+  .postnav-area {
+    gap: var(--space-xs);
+    flex-direction: column;
+  }
+  .post-btn {
+    width: 100%;
+  }
+}

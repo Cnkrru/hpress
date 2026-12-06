@@ -1,0 +1,30 @@
+<div class="post">
+  <div class="sidebar-mask" id="sidebar-mask"></div>
+  <aside class="post-sidebar" id="post-sidebar">
+    <div class="sidebar-inner">
+      <div class="sb-head">
+        <span>文档</span>
+        <button class="sb-close" id="sb-close" type="button" aria-label="关闭菜单">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <ul class="sb-tree" id="sb-tree">{{SIDEBAR}}</ul>
+    </div>
+  </aside>
+
+  <div class="post-main">
+    <div class="content">{{CONTENT}}</div>
+
+    <div class="mian-footer">
+      <div class="el">
+        <div class="meta"><p class="update">{{UPDATED}}</p></div>
+        <div class="links">{{EDIT_LINK}}</div>
+      </div>
+      {{POST_NAV}}
+    </div>
+  </div>
+
+  <aside class="toc-sidebar" id="toc-sidebar">
+    {{TOC}}
+  </aside>
+</div>
