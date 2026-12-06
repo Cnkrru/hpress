@@ -13,7 +13,7 @@
 ## 快速开始
 
 ```bash
-npm i -D hpress
+npm i -D @nkrru/hpress
 npx hp init my-docs
 cd my-docs
 npm install

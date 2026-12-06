@@ -1,6 +1,6 @@
 {
-  "name": "hpress",
-  "version": "0.1.1",
+  "name": "@nkrru/hpress",
+  "version": "0.1.0",
   "description": "Hpress：纯 Node 构建期直出的静态文档站，docs/ 目录即站点，无 Vue / Vite",
   "type": "module",
   "bin": {
@@ -32,6 +32,9 @@
   "homepage": "https://github.com/Cnkrru/hpress#readme",
   "bugs": {
     "url": "https://github.com/Cnkrru/hpress/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "dependencies": {
     "@mdit/plugin-container": "^2.2.0",

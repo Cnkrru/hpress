@@ -1,4 +1,4 @@
-/* 项目初始化：生成用户侧最小站点，引擎仍由 hpress 包提供 */
+/* 项目初始化：生成用户侧最小站点，引擎仍由 @nkrru/hpress 包提供 */
 import { readFileSync } from 'node:fs'
 import { mkdir, stat, writeFile } from 'node:fs/promises'
 import { basename, dirname, join, resolve } from 'node:path'
@@ -62,7 +62,7 @@ const indexTemplate = (): string => `# 我的文档
 :::
 `
 
-// 项目清单：只依赖 hpress，脚本直接调用 hp
+// 项目清单：只依赖 @nkrru/hpress，脚本直接调用 hp
 const packageTemplate = (name: string): string =>
   `${JSON.stringify(
     {
@@ -75,7 +75,7 @@ const packageTemplate = (name: string): string =>
         preview: 'hp preview',
       },
       devDependencies: {
-        hpress: `^${ENGINE_VERSION}`,
+        '@nkrru/hpress': `^${ENGINE_VERSION}`,
       },
     },
     null,
