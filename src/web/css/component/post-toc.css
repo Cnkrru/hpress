@@ -101,7 +101,7 @@
   }
 }
 .toc-sidebar {
-  width: 220px;
+  width: 200px;
   max-height: calc(100vh - 56px - 16px - var(--space-sm));
   box-sizing: border-box;
   padding: var(--space-xs) 0;
@@ -163,7 +163,7 @@
 }
 @media (width<=1280px) {
   .toc-sidebar {
-    width: 200px;
+    width: 192px;
   }
 }
 @media (width<=1024px) {

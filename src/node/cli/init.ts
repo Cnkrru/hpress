@@ -12,6 +12,7 @@ const ENGINE_VERSION = (
 
 // 默认站点图标随引擎分发，init 时写入新项目的 .hp/public
 const DEFAULT_ICON = readFileSync(new URL('../../../.hp/public/favicon.ico', import.meta.url))
+const DEFAULT_ICON_SVG = readFileSync(new URL('../../../.hp/public/favicon.svg', import.meta.url))
 
 /* ====================<template>==================== */
 // 包名只允许小写字母、数字与 . _ -，其余字符收敛为连字符
@@ -98,6 +99,7 @@ const filesOf = (name: string): InitFile[] => [
   { path: 'package.json', content: packageTemplate(name) },
   { path: '.hp/hp.config.ts', content: configTemplate() },
   { path: '.hp/public/favicon.ico', content: DEFAULT_ICON },
+  { path: '.hp/public/favicon.svg', content: DEFAULT_ICON_SVG },
   { path: 'docs/index.md', content: indexTemplate() },
   { path: '.gitignore', content: 'node_modules/\ndist/\n' },
 ]

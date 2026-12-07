@@ -10,15 +10,17 @@
   max-height: calc(100vh - 56px - 16px - var(--space-sm));
   box-sizing: border-box;
   padding: var(--space-xs) 0;
-  flex: 0 0 240px;
+  flex: 0 0 224px;
   align-self: flex-start;
   position: sticky;
   top: 72px;
   overflow-y: auto;
 }
 .post-main {
-  flex: auto;
+  flex: 1 1 auto;
   min-width: 0;
+  max-width: 800px;
+  margin: 0 auto;
 }
 .mian-footer {
   border-top: 1px solid color-mix(in srgb, var(--g-color) 12%, transparent);
