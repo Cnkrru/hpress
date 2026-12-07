@@ -1,6 +1,6 @@
 {
   "name": "@nkrru/hpress",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Hpress：纯 Node 构建期直出的静态文档站，docs/ 目录即站点，无 Vue / Vite",
   "type": "module",
   "bin": {
