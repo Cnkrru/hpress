@@ -57,7 +57,16 @@
 }
 @media (width<=768px) {
   .nav {
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav::-webkit-scrollbar {
     display: none;
+  }
+  .nav-links {
+    gap: 16px;
   }
 }
 .el-btn {
@@ -114,6 +123,12 @@
 @media (width<=1024px) {
   .hamburger {
     display: flex;
+  }
+}
+/* 手机宽度由本地导航条的「菜单」接管，避免页眉出现重复入口 */
+@media (width<=768px) {
+  .hamburger {
+    display: none;
   }
 }
 .header {
@@ -181,5 +196,8 @@
   }
   .el-list {
     gap: 8px;
+  }
+  .nav-links {
+    gap: 12px;
   }
 }
